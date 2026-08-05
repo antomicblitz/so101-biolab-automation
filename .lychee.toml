@@ -47,4 +47,6 @@ exclude = [
     # Reference sites — timeout in CI
     "^https://keepachangelog\\.com",
     "^https://semver\\.org",
-]
+    # ScienceDirect — 403 bot protection (every SD link 403s automated checkers)
+    "^https://www\\.sciencedirect\\.com",
+] 
