@@ -4,6 +4,8 @@
 # truth for the link checker. Edit it once, all repos benefit.
 #
 # Source: antomicblitz/opencode-config/.github/workflows/links.yml@v1
+#         (pinned to SHA because the org's policies require SHA-pinned
+#         references for both actions and reusable workflows)
 name: Link Checker
 
 on:
@@ -18,4 +20,4 @@ on:
 
 jobs:
   check-links:
-    uses: antomicblitz/opencode-config/.github/workflows/links.yml@v1
+    uses: antomicblitz/opencode-config/.github/workflows/links.yml@a798dfeb88b0db1da49443b77ec1798e8526b82f
